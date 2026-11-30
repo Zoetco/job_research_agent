@@ -16,6 +16,7 @@ Thumbs.db
 .vscode/settings.json
 
 # Claude Code : réglages personnels locaux
-.claude/settings.local.jsonx²
+.claude/settings.local.json
+
 # CV générés
 cv/out/
