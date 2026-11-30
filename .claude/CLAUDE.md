@@ -2,7 +2,7 @@
 
 ## Vision
 Application locale qui accompagne une personne en recherche d'emploi : centraliser et prioriser les offres, personnaliser CV et lettre de motivation, suivre les candidatures.
-Public cible : des personnes **sans connaissances informatiques**. Détails dans `docs/vision.md`.
+Public cible : des **jeunes diplômé·es** en première recherche d'emploi, motivé·es, avec des bases en informatique mais **non techniques** (autonomes grâce à une documentation pas à pas). Détails dans `docs/vision.md`.
 
 ## Architecture (hybride)
 - **Application locale** (interface, sans IA) : CV, éditeur de lettre, suivi, statistiques.
