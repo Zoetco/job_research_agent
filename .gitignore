@@ -1,0 +1,19 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets (clé du service account Google, clés API...)
+.env
+*.json.key
+credentials*.json
+service_account*.json
+secrets/
+
+# Fichiers système et éditeur
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# Claude Code : réglages personnels locaux
+.claude/settings.local.jsonx²
