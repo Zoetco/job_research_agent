@@ -20,3 +20,6 @@ Thumbs.db
 
 # CV générés
 cv/out/
+
+# Données personnelles
+perso/
